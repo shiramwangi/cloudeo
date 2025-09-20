@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Updated color scheme to match user's blue palette */
+    /* Themeable Colors - Updated to Blue Palette */
+    --background: 210 40% 8%; /* Deep Navy #0F1A2B */
+    --foreground: 210 20% 85%; /* Light blue-gray for text */
+
+    --muted: 210 30% 25%; /* Dusty Blue #52677D */
+    --muted-foreground: 210 15% 70%; /* Lighter blue-gray */
+    --muted-foreground-light: 210 15% 70% / 0.5;
+    --muted-foreground-dark: 210 15% 70% / 0.6;
+
+    --card: 210 25% 75% / 0.01; /* Ivory with transparency */
+    --card-foreground: 210 20% 85%;
+
+    --popover: 210 40% 8%; /* Deep Navy */
+    --popover-foreground: 210 20% 85%;
+
+    /* Primary Accent Colors - Updated to Blue Gradient */
+    --primary: 210 35% 30%; /* Midnight Blue #1C2E4A */
+    --primary-foreground: 40 15% 85%; /* Buttercream #D1CFC9 */
+    --primary-dark: 210 50% 15%; /* Darker navy */
+    --primary-light: 210 25% 75%; /* Ivory #BDC4D4 */
+
+    /* Secondary Accent Colors */
+    --secondary: 210 25% 75%; /* Ivory #BDC4D4 */
+    --secondary-foreground: 210 40% 15%; /* Dark navy for contrast */
+
+    --accent: 210 30% 35%; /* Medium blue */
+    --accent-foreground: 210 20% 85%;
+
+    --border: 210 25% 75% / 0.08; /* Ivory with transparency */
+    --border-light: 210 40% 8% / 0.1;
+    --border-dark: 210 40% 8% / 0.05;
+
+    --ring: 210 35% 30%; /* Midnight Blue */
+
+    --radius: 0.5rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
